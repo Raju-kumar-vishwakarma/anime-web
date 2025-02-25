@@ -1,0 +1,108 @@
+.anime-details-container {
+    padding: 20px;
+
+  }
+  
+  .anime-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .anime-info img {
+    width: 300px;
+    border-radius: 10px;
+  }
+  
+  .anime-content {
+    max-width: 600px;
+    text-align: left;
+  }
+  
+  .anime-content h1 {
+    font-size: 2rem;
+    color: #ff4757;
+  }
+  
+  .anime-content p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+  
+  .watch-trailer {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #ff4757;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+  }
+  
+  .watch-trailer:hover {
+    background-color: #e84118;
+  }
+  
+  .related-anime {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  .anime-card {
+    background: none;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+  }
+  
+  .anime-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .anime-card img {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  .anime-details-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: white;
+  }
+  
+  .anime-image {
+    width: 250px;
+    border-radius: 10px;
+    border: 6px solid yellow;
+    border-radius: 12px;
+  }
+  
+  .anime-info {
+    max-width: 600px;
+    padding-left: 20px;
+  }
+  
+  .buttons {
+    margin-top: 15px;
+  }
+  
+  .watch-now {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #ff4757;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  .watch-now:hover {
+    background: #e84118;
+  }
+

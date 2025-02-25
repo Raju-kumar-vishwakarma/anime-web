@@ -1,0 +1,56 @@
+.search-container {
+    text-align: center;
+    padding: 200px;
+  }
+  
+  form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    /* margin-bottom: 400px; */
+  }
+  
+  input {
+    padding: 10px;
+    font-size: 16px;
+    width: 250px;
+  }
+  
+  button {
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #ff4757;
+    color: white;
+    height: 38px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #e84118;
+  }
+  
+  .search-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  .anime-card {
+    background: #222;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s;
+    height: 400px;
+  }
+  
+  .anime-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .anime-card img {
+    width: 100%;
+    border-radius: 8px;
+  }

@@ -1,0 +1,27 @@
+.genres-container {
+    text-align: center;
+    padding: 20px;
+    color: white;
+  }
+  
+  .genres-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .genre-card {
+    background: #ff4757;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .genre-card:hover {
+    background: #e84118;
+  }

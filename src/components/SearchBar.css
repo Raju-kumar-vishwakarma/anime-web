@@ -1,0 +1,31 @@
+.search-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+  }
+  
+  .search-form input {
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ff5722;
+    border-radius: 5px;
+    outline: none;
+  }
+  
+  .search-form button {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+  }
+  
+  .search-form button:hover {
+    background-color: #e64a19;
+  }

@@ -1,0 +1,94 @@
+.trending-container {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    /* margin-left: 200px */
+  }
+
+  .trending-container h2{
+    
+    margin-top: 5em ;
+    margin-bottom: 5rem;
+   
+  }
+
+  .anime-slide {
+    display: flex;
+    flex-direction: column;  /* Stack image and text */
+    align-items: center; /* Center content */
+    justify-content: center;
+    text-align: center;
+    width: 200px; /* Fixed width */
+    margin: auto; /* Center in the container */
+    margin-left: 150px;
+
+  }
+  
+  .anime-slide img {
+    width: 100%; /* Make image responsive */
+    max-width: 200px; /* Set max width */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+    height: 300px;
+    border: 2px solid y;
+}
+  
+.anime-slide img:hover {
+  transform: scale(1.1);
+}
+  
+.anime-slide p {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #fff; /* White text for visibility */
+  text-align: center;
+  max-width: 200px;
+  font-size: larger;
+}
+
+
+.trending-anime {
+  padding: 20px;
+  text-align: center;
+}
+
+.trending-anime h2 {
+  color: #ff5722;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.anime-list {
+  /* display: flex; */
+  overflow-x: auto;
+  gap: 15px;
+  padding: 10px;
+}
+
+.anime-card {
+  background-color: #222;
+  border-radius: 10px;
+  overflow: hidden;
+  min-width: 150px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.anime-card:hover {
+  transform: scale(1.05);
+}
+
+.anime-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.anime-card p {
+  padding: 10px;
+  font-size: 14px;
+  color: white;
+}
+
