@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import axios from "axios";
+import { GoGoAnime } from 'gogoanime-api';
 import "./AnimeDetails.css"; // Ensure this file exists
 
 const AnimeDetails = () => {
@@ -35,7 +36,7 @@ const AnimeDetails = () => {
       <div className="anime-info">
         <h1>{anime.title}</h1>
         <p><strong>Episodes:</strong> {anime.episodes || "Unknown"}</p>
-        <p><strong>Rating:</strong> {anime.score || "N/A"}</p>
+        <p><strong>⭐ Rating:</strong> {anime.score || "N/A"}</p>
         <p><strong>Synopsis:</strong> {anime.synopsis}</p>
         
         {/* Watch Now Button */}

@@ -1,0 +1,66 @@
+.upcoming-anime-container {
+  text-align: center;
+  padding: 20px;
+  /* background: rgba(0, 0, 0, 0.658); */
+  color: white;
+  min-height: 100vh;
+}
+
+.upcoming-anime-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+  padding: 10px;
+}
+
+/* 🖥️ Default for Larger Screens */
+.upcoming-anime-card {
+  background: #161515ba;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+h3 ,p{
+    font-weight: 700;
+    color: #ff9800;
+    font-size: 0.8rem;
+}
+.upcoming-anime-card:hover {
+  transform: scale(1.05);
+}
+
+.upcoming-anime-image {
+  width: 100%;
+  border: 2px solid yellow;
+  border-radius: 8px;
+}
+
+/* 📱 Mobile Screens (Below 600px) */
+@media (max-width: 600px) {
+  .upcoming-anime-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 Columns */
+    /* gap: 10px; */
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .upcoming-anime-card {
+    padding: 8px;
+    border-radius: 8px;
+  }
+
+  .upcoming-anime-image {
+    border-radius: 6px;
+  }
+}
+
+/* 📟 Tablet Screens (Between 600px - 900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+  .upcoming-anime-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5rem;
+    padding: 1rem;
+  }
+}

@@ -43,7 +43,7 @@
 //             <div key={anime.mal_id} className="anime-card">
 //               <img src={anime.images.jpg.image_url} alt={anime.title} className="anime-image" />
 //               <h3>{anime.title}</h3>
-//               <p>⭐ {anime.score || "N/A"}</p>
+//               <p>⭐{anime.score || "N/A"}</p>
 //             </div>
 //           ))}
 //         </div>

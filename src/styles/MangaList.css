@@ -1,0 +1,57 @@
+.manga-container {
+    padding: 20px;
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+}
+
+.manga-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.manga-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    justify-content: center;
+}
+
+.manga-card {
+    background-color: #222;
+    padding: 12px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.manga-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0px 6px 15px rgba(255, 165, 0, 0.4);
+}
+
+.manga-img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.manga-name {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ff9800;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .manga-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    }
+}

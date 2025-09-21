@@ -1,51 +1,107 @@
 .popular-anime-container {
-    text-align: center;
-    padding: 20px;
+  text-align: center;
+  padding: 20px;
+}
+
+.popular-anime-grid {
+  padding: 100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  align-content: center;
+  justify-content: space-around;
+}
+
+.popular-anime-card {
+  background-color: #1f1e1eed;
+  width: 12rem;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s;
+  min-height: 316px;
+}
+
+.popular-anime-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0px 6px 15px rgba(255, 165, 0, 0.4);
+}
+
+.popular-anime-card img {
+  width: 100%;
+  border-radius: 8px;
+  border: 2px solid yellow;
+  height: auto;
+}
+
+.popular-view-details {
+  display: inline-block;
+  padding: 8px 12px;
+  /* background: #ff4757; */
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.popular-view-details:hover {
+  /* background: #e84118; */
+  color: white;
+}
+
+@media (min-width: 375px) and (max-width: 500px) {
+  .popular-top-anime-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem;
   }
-  
-  .anime-grid {
+  .popular-anime-grid {
+    padding: 7px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
-    gap: 20px;
-    padding: 20px;
-    /* background-color: non3; */
-
+    grid-template-columns: repeat(2, 1fr);
+    height: auto;
+    justify-content: space-between;
   }
-  
-  .anime-card {
-    /* background-color: yellow; */
-    background: none;
-    padding: 15px;
-    border-radius: 10px;
-    text-align: center;
-    transition: transform 0.3s;
-
-  }
-  
-  .anime-card:hover {
-    transform: scale(1.05);
-    background: #000;
-    height: 200ox;
-  }
-  
-  .anime-card img {
-    width: 100%;
-    border-radius: 8px;
-    border: 2px solid yellow;
-    height: 300px;
-  }
-  
-  .view-details {
+  .popular-view-details {
+    width: 200px;
+    /* align-content: center; */
     display: inline-block;
-    padding: 8px 12px;
-    /* background: #ff4757; */
+    padding: 7px 5px;
     color: white;
     text-decoration: none;
     border-radius: 5px;
     margin-top: 10px;
   }
-  
-  .view-details:hover {
-    /* background: #e84118; */
-    color: white;
+  .popular-anime {
+    padding: 20px 0;
   }
+  .popular-anime-container {
+    text-align: center;
+    padding: 0;
+  }
+}
+
+@media (min-width: 501px) and (max-width: 790px) {
+  .popular-top-anime-grid {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 2rem;
+  }
+  .popular-anime-grid {
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-content: center;
+    justify-content: space-around;
+  }
+  .popular-view-details {
+    width: 200px;
+    /* align-content: center; */
+    display: inline-block;
+    padding: 7px 5px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+  }
+  .popular-anime {
+    padding-bottom: 50px;
+  }
+}

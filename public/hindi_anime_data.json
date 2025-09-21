@@ -1,0 +1,51 @@
+[
+    {
+        "title": "Demon Slayer: Kimetsu no Yaiba (Hindi Dub)",
+        "image": "https://static.crunchyroll.com/demon-slayer-thumb.jpg",
+        "genre": [
+            "Action",
+            "Supernatural"
+        ],
+        "link": "https://www.crunchyroll.com/series/GY5P48XEY/demon-slayer-kimetsu-no-yaiba"
+    },
+    {
+        "title": "Naruto (Hindi Dub)",
+        "image": "https://static.crunchyroll.com/naruto-thumb.jpg",
+        "genre": [
+            "Adventure",
+            "Ninja",
+            "Coming-of-age"
+        ],
+        "link": "https://www.crunchyroll.com/series/GY9PJ5KWR/naruto"
+    },
+    {
+        "title": "Attack on Titan (Hindi Dub)",
+        "image": "https://static.crunchyroll.com/aot-thumb.jpg",
+        "genre": [
+            "Action",
+            "Drama",
+            "Fantasy"
+        ],
+        "link": "https://www.crunchyroll.com/series/GR751KNZY/attack-on-titan"
+    },
+    {
+        "title": "Spy x Family (Hindi Dub)",
+        "image": "https://static.crunchyroll.com/spy-x-family-thumb.jpg",
+        "genre": [
+            "Comedy",
+            "Action",
+            "Family"
+        ],
+        "link": "https://www.crunchyroll.com/series/G4PH0WEKE/spy-x-family"
+    },
+    {
+        "title": "Chainsaw Man (Hindi Dub)",
+        "image": "https://static.crunchyroll.com/chainsaw-man-thumb.jpg",
+        "genre": [
+            "Horror",
+            "Action",
+            "Dark Fantasy"
+        ],
+        "link": "https://www.crunchyroll.com/series/GVDHX8QNW/chainsaw-man"
+    }
+]

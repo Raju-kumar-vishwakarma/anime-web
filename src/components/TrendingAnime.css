@@ -1,9 +1,9 @@
-.trending-container {
+/* .trending-container {
     text-align: center;
     padding: 20px;
     color: white;
     /* margin-left: 200px */
-  }
+  
 
   .trending-container h2{
     
@@ -18,7 +18,7 @@
     align-items: center; /* Center content */
     justify-content: center;
     text-align: center;
-    width: 200px; /* Fixed width */
+    width: 500px; /* Fixed width */
     margin: auto; /* Center in the container */
     margin-left: 150px;
 
@@ -31,7 +31,7 @@
     border-radius: 10px;
     transition: transform 0.3s ease-in-out;
     height: 300px;
-    border: 2px solid y;
+    border: 2px solid yellow;
 }
   
 .anime-slide img:hover {
@@ -46,6 +46,7 @@
   text-align: center;
   max-width: 200px;
   font-size: larger;
+  width: 200px;
 }
 
 
@@ -91,4 +92,4 @@
   font-size: 14px;
   color: white;
 }
-
+ 

@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
 import "./Search.css";
+import "tailwindcss";
 
 function Search() {
   const [query, setQuery] = useState("");
@@ -13,7 +14,7 @@ function Search() {
 
     try {
       const response = await axios.get(
-        `https://api.jikan.moe/v4/anime?q=${query}&limit=10`
+        `https://api.jikan.moe/v4/anime?q=${query}&limit=15`
       );
       setAnimeList(response.data.data);
     } catch (error) {
@@ -23,20 +24,20 @@ function Search() {
 
   return (
     <div className="search-container">
-      <h1>Search Anime</h1>
+      <span className="search-Anime">Search Anime</span>
       <form onSubmit={handleSearch}>
-        <input
+        <input 
           type="text"
           placeholder="Enter anime name..."
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-        />
-        <button type="submit">Search</button>
+        className="search-input-anime border-2 border-yellowgreen"/>
+        <button className="search-btn" type="submit">Search</button>
       </form>
 
       <div className="search-results">
         {animeList.map((anime) => (
-          <div key={anime.mal_id} className="anime-card">
+          <div key={anime.mal_id} className="search-anime-card">
             <Link to={`/anime/${anime.mal_id}`}>
               <img src={anime.images.jpg.image_url} alt={anime.title} />
             </Link>
